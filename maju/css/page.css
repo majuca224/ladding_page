@@ -1,0 +1,185 @@
+
+css
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    /* para deixar tudo padrão */
+}
+
+
+header{
+    text-transform: capitalize;  /* para deixar as primeiras letras maiúsculas */
+    background-color: rgba(159, 99, 166, 0.844);  /* cor de fundo  */
+    padding: 10px 100px;  /*define o espaço entre o conteúdo e a borda*/
+    text-align: center; /* alinhar o texto no centro  */
+
+}
+
+header h1 {
+/*   */
+    color: rgb(45, 45, 88);  /* cor do texto h1  */
+    font-size: 2rem; /* tamanho da fonte  */
+    margin-bottom: 5%; /* tamanho de espaço abaixo  */
+
+}
+
+header h2{
+    color: rgb(14, 14, 102); /* cor do texto h2  */
+    font-weight: normal; /* o quão escuro o texto irá ficar  */
+    margin-bottom: 5%;  /* tamanho do espaço abaixo */
+}
+
+
+nav ul {
+    list-style: circle;  /*estilizar, nesses caso, adicionar os circulos*/
+    color: rgb(27, 10, 60);   /* cor dos circulos */
+    display: flex;   /* deixa horizontal */
+    gap: 2rem ;   /* controla o espaço entre cada uma */
+    
+}
+nav a {
+    text-decoration-color: rgb(66, 27, 82);
+    color: rgb(46, 29, 115);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav a:hover{   /* mudar a cor caso passe o mouse */
+    color: rgb(227, 205, 205);
+    
+}
+
+#sobre {
+    background-color:  rgb(163, 118, 169);
+    padding: 50px 50px;
+   text-align: center;
+}
+
+#sobre img {
+    
+  border-radius: 10% ;   /* tiras as pontinhas da borda */
+  overflow: hidden;   /* para que a foto fique alinhada corretamente */
+  width: 200px;   /* largura */
+  height: auto;   /* altura*/
+  
+}
+
+#sobre h2 {
+    color:  rgba(255, 255, 255, 0.64);
+    margin-bottom: 2%;
+    background-color:rgba(125, 69, 159, 0.856);
+    display: inline-block;   /* ---------------- */
+    border-radius: 8px;
+    padding: 5px 10px;
+}
+    
+    
+
+#sobre p {
+    color: rgb(0, 0, 0);
+    font-size: 150% ;   /* definir tamanho da fonte */
+    line-height: 1.3; /* espaçamento */
+    margin-bottom: 50px;
+    margin-left: 00px;  /* move para direita */
+    
+
+}
+
+#habilidades {
+
+    background-color: rgb(163, 118, 169);
+    padding: 50px 50px;
+    text-align: center;
+
+  
+}
+
+#habilidades h2 {
+    color: rgba(255, 255, 255, 0.64);
+    background-color: rgba(125, 69, 159, 0.856);
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 8px;
+}
+
+#habilidades ul{
+   list-style-type: circle;
+   text-transform: capitalize;
+   margin-top: 20px;
+}
+
+#habilidades li {
+
+
+  background-color: rgb(203, 156, 220);
+  color: rgb(60, 10, 83);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+#experiências {
+    text-transform: capitalize;
+    background-color:  rgb(163, 118, 169);
+    padding: 50px;
+    text-align: center;
+
+}
+
+#experiências h2 {
+    color:rgba(255, 255, 255, 0.64); 
+    background-color:rgba(125, 69, 159, 0.856) ;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 8px;
+
+}
+#experiências ul{
+    list-style-type: circle;
+    margin-top: 20px;
+  
+}
+
+#experiências li {
+  background-color: rgb(203, 156, 220);
+  color: rgb(60, 10, 83);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+
+}
+
+#contatos {
+  text-transform: capitalize;
+  background-color:  rgb(163, 118, 169);
+  padding: 50px;
+  text-align: center;
+
+}
+
+#contatos h2 {
+
+    color:rgba(255, 255, 255, 0.64); 
+    background-color:rgba(125, 69, 159, 0.856) ;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 8px;
+}
+
+#contatos ul{
+    list-style-type: circle;
+    margin-top: 20px;
+
+}
+
+#contatos li {
+  background-color: rgb(203, 156, 220);
+  color: rgb(60, 10, 83);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+
+
+}
